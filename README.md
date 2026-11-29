@@ -34,7 +34,16 @@ Las skills deberían estar disponibles a partir del siguiente turno. Si no apare
 
 La desinstalación no borra las skills originales. No muevas este repositorio mientras sus enlaces estén instalados.
 
-En macOS/Linux, crea enlaces simbólicos de las carpetas de `skills/` dentro de `~/.agents/skills/`, sin reemplazar instalaciones existentes.
+## Instalar en Linux y macOS
+
+`scripts/install.sh` hace lo mismo con enlaces simbólicos en `~/.agents/skills/`: comprueba todos los nombres antes de crear nada y no reemplaza instalaciones existentes.
+
+```sh
+scripts/install.sh               # instalar
+scripts/install.sh --dry-run     # ver lo que haría, sin cambios
+scripts/install.sh --uninstall   # quitar solo los enlaces a las skills de este repo
+scripts/install.sh --dest DIR    # destino alternativo
+```
 
 ## Adaptación y validación
 
